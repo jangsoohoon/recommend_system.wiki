@@ -19,3 +19,5 @@ DCG 에서 log 를 사용한 이유는 1등 에서 2등 맞춘 가중치와 2등
 
 > 
 ***
+
+![](https://user-images.githubusercontent.com/3907357/102959116-ffa25c80-4521-11eb-9065-104bdeabb660.png)
