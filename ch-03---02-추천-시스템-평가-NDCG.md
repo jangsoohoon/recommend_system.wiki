@@ -24,3 +24,5 @@ DCG 에서 log 를 사용한 이유는 1등 에서 2등 맞춘 가중치와 2등
 
 ![](https://user-images.githubusercontent.com/3907357/102959283-658ee400-4522-11eb-8465-65c011b43ada.png)
 [https://towardsdatascience.com/confusion-matrix-for-your-multi-class-machine-learning-model-ff9aa3bf7826](https://towardsdatascience.com/confusion-matrix-for-your-multi-class-machine-learning-model-ff9aa3bf7826)
+
+[NDCG](https://ride-or-die.info/normalized-discounted-cumulative-gain/)
